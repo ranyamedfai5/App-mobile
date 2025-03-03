@@ -1,0 +1,7 @@
+{
+  "name": "Projet_Le_Petit_Prince",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
