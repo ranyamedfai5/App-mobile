@@ -1,17 +1,35 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
     <ion-title>
-      Tab 2
+      Gallerie images
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
-</ion-content>
+<ion-content>
+
+  <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+    <ion-refresher-content  >
+    </ion-refresher-content>
+  </ion-refresher>
+
+  <ion-list *ngIf="galleries.length > 0">
+    <ion-item *ngFor="let gallery of galleries">
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>{{ gallery.titre }}</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          
+              <ion-img *ngFor="let photo of gallery.photos" [src]="'https://sebastien-thon.fr/prince/images/' + photo.image" > </ion-img>
+            
+        </ion-card-content>
+        <p>{{gallery.texte}}</p>
+      </ion-card>
+    </ion-item>
+  </ion-list>
+      
+      </ion-content>
+      
+

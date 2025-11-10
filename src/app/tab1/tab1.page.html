@@ -1,17 +1,42 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
     <ion-title>
-      Tab 1
+      Articles
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 1</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content>
+  <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+    <ion-refresher-content  >
+    </ion-refresher-content>
+  </ion-refresher>
 
-  <app-explore-container name="Tab 1 page"></app-explore-container>
-</ion-content>
+  <ion-searchbar [(ngModel)]="searchTerm" debounce="500" showClearButton="true" placeholder="Rechercher..."(ionInput)="onSearch()"></ion-searchbar>
+  
+  <!-- Toggle pour afficher les favoris -->
+  <ion-toggle [(ngModel)]="showFavoris" color="primary">
+    <ion-label>Afficher les favoris</ion-label>
+  </ion-toggle>
+  
+  <ion-list *ngIf="(showFavoris ? getFavoris() : getFilteredArticles()).length > 0">
+    <ion-item *ngFor="let article of (showFavoris ? getFavoris() : getFilteredArticles())">
+      <ion-card>
+
+        <ion-card-header>
+          <ion-card-title>{{ article.titre }}</ion-card-title>
+          <ion-card-subtitle>{{ article.date | date: 'dd/MM/yyyy HH:mm:ss'}}</ion-card-subtitle>
+        </ion-card-header>
+        
+        <ion-card-content>
+          <ion-img *ngFor="let photo of article.photos" [src]="'https://sebastien-thon.fr/prince/images/' + photo.image" class="full-width-img"></ion-img>
+          <p>{{ article.texte }}</p>
+        </ion-card-content>
+  
+        <ion-toggle [(ngModel)]="article.favori" (ionChange)="toggleFavori(article)" color="primary">
+          <ion-label>{{ article.favori ? 'Retirer des favoris' : 'Ajouter aux favoris' }}</ion-label>
+        </ion-toggle>
+      </ion-card>
+    </ion-item>
+  </ion-list>
+  

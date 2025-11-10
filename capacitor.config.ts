@@ -2,8 +2,9 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'io.ionic.starter',
-  appName: 'Projet_Le_Petit_Prince',
-  webDir: 'www'
+  appName: 'Le Petit Prince',
+  webDir: 'www',
+  
 };
 
 export default config;

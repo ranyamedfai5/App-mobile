@@ -1,0 +1,29 @@
+<ion-content>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Connexion</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-item>
+        <ion-label position="floating">Login</ion-label>
+        <ion-input name="login" [(ngModel)]="login"></ion-input>
+      </ion-item>
+      
+      <ion-item>
+        <ion-label position="floating">Mot de passe</ion-label>
+        <ion-input name="password" [(ngModel)]="password" type="password"></ion-input>
+      </ion-item>
+      
+      <ion-item>
+        <ion-label>Se souvenir de moi</ion-label>
+        <ion-checkbox [checked]="rememberMe" (ionChange)="rememberMe = $event.detail.checked"></ion-checkbox>
+      </ion-item>
+      <ion-button expand="block" (click)="seConnecter()">
+        Se connecter
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+  
+  
+</ion-content>

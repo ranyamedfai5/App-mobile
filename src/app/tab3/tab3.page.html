@@ -1,17 +1,29 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 3
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
+
+  <ion-header>
     <ion-toolbar>
-      <ion-title size="large">Tab 3</ion-title>
+      <ion-title>Dates Importantes</ion-title>
     </ion-toolbar>
   </ion-header>
 
-  <app-explore-container name="Tab 3 page"></app-explore-container>
+  <ion-content>
+  <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+    <ion-refresher-content  >
+    </ion-refresher-content>
+  </ion-refresher>
+
+  <ion-card *ngFor="let date of dates">
+    <ion-card-header>
+      <ion-card-title>{{ date.titre }}</ion-card-title>
+      <ion-card-subtitle>
+        {{ date.date | date:'dd/MM/yyyy HH:mm' }}
+        <span *ngIf="date.classe !== 0"> - Classe {{ date.classe }}</span>
+      </ion-card-subtitle>
+    </ion-card-header>
+    <ion-card-content>
+      {{ date.texte }}
+    </ion-card-content>
+  </ion-card>
+ 
 </ion-content>
+

@@ -1,0 +1,211 @@
+/* Contexte général de la page */
+@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Indie+Flower&family=Nunito&display=swap');
+
+
+/* Contenu principal */
+ion-content {
+  --background: #F5EED7;
+  --padding-start: 10px;
+  --padding-end: 10px;
+  --padding-top: 10px;
+  --padding-bottom: 10px;
+  font-family: 'Nunito', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Header */
+ion-header {
+  background-color: #1F3A5F;
+}
+
+ion-toolbar {
+  --background: #1F3A5F;
+  --color: #FFFEF7;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+}
+
+ion-title {
+  font-family: 'Indie Flower', cursive ;
+  font-size: 1.6rem ;
+  font-weight: 600 ;
+  color: #F0B400 ;
+  text-align: center ;
+}
+
+/* Container de contact */
+.contact-container {
+  background: #FFFEF7;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-title {
+  font-family: 'Caveat', cursive;
+  font-size: 1.8rem;
+  color: #1F3A5F;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.contact-section {
+  margin-bottom: 25px;
+}
+
+.contact-section h3 {
+  font-family: 'Indie Flower', cursive;
+  color: #1F3A5F;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  border-bottom: 2px solid rgba(240, 180, 0, 0.3);
+  padding-bottom: 5px;
+}
+
+.contact-info {
+  padding-left: 15px;
+  line-height: 1.6;
+  color: #2A2B2E;
+}
+
+.contact-info p {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+}
+
+ion-icon {
+  margin-right: 10px;
+  color: #F0B400;
+  font-size: 1.2rem;
+}
+
+
+
+
+
+/* Formulaire de contact */
+.contact-form {
+  background: rgba(31, 58, 95, 0.05);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.form-title {
+  font-family: 'Caveat', cursive;
+  color: #1F3A5F;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+/* Correction pour les items de formulaire */
+ion-item {
+  --background: #FFFEF7 ;
+  --border-color: rgba(31, 58, 95, 0.2) ;
+  --border-radius: 8px ;
+  --padding-start: 10px ;
+  margin-bottom: 15px ;
+  border-radius: 8px ;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+ion-label {
+  font-family: 'Nunito', sans-serif ;
+  color: #1F3A5F ;
+  font-weight: 500 ;
+}
+
+ion-input, ion-textarea {
+  --padding-start: 10px ;
+  --placeholder-color: rgba(42, 43, 46, 0.6) ;
+  --placeholder-opacity: 0.8 ;
+  font-family: 'Nunito', sans-serif ;
+  color: #2A2B2E ;
+}
+
+ion-button.submit-button {
+  --background: #1F3A5F ;
+  --background-activated: #15293F ;
+  --color: #FFFEF7 ;
+  --border-radius: 8px ;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) ;
+  margin-top: 10px ;
+  font-family: 'Nunito', sans-serif ;
+  font-weight: 600 ;
+  text-transform: uppercase;
+  letter-spacing: 0.05em ;
+}
+
+/* Footer */
+ion-footer {
+  background-color: #1F3A5F;
+  padding: 8px 0;
+  text-align: center;
+  color: #FFFEF7;
+  font-family: 'Indie Flower', cursive;
+  font-size: 0.9rem;
+}
+
+/* Pour les cartes déjà existantes */
+ion-card {
+  border-radius: 15px ;
+  margin: 16px 0 ;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) ;
+  overflow: hidden ;
+  transition: transform 0.3s ease ;
+  background: #FFFEF7;
+}
+
+ion-card:active {
+  transform: scale(0.98) ;
+}
+
+ion-card:hover {
+  transform: translateY(-5px) ;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2) ;
+}
+
+ion-card-header {
+  background: #1F3A5F ;
+  padding: 16px ;
+  border-bottom: none ;
+}
+
+ion-card-title {
+  font-family: 'Caveat', cursive ;
+  font-size: 1.5rem ;
+  color: #F0B400 ;
+  margin-bottom: 5px ;
+}
+
+ion-card-subtitle {
+  color: #FFFEF7 ;
+  font-size: 0.9rem ;
+  font-style: italic ;
+}
+
+ion-card-content {
+  padding: 18px ;
+  line-height: 1.6 ;
+  color: #2A2B2E ;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .contact-container {
+    margin: 12px 0;
+    padding: 15px;
+  }
+  
+  .contact-title {
+    font-size: 1.6rem;
+  }
+  
+  ion-title {
+    font-size: 1.4rem ;
+  }
+  
+  
+}

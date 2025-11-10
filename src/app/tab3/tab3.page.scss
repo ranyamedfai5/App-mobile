@@ -1,0 +1,167 @@
+/* Variables de couleurs thématiques */
+:root {
+    --petit-prince-yellow: #F0B400;      /* Jaune du Petit Prince */
+    --desert-sand: #F5EED7;              /* Sable du désert */
+    --night-blue: #1F3A5F;               /* Bleu nuit étoilée */
+    --fox-orange: #D85A00;               /* Orange renard */
+    --rose-pink: #FF6B6B;                /* Rose pour la rose */
+    --star-white: #FFFEF7;               /* Blanc étoilé */
+    --text-dark: #2A2B2E;                /* Texte principal */
+    --shadow-light: rgba(0, 0, 0, 0.1);  /* Ombre légère */
+  }
+  
+  /* Police personnalisée */
+  @import url('https://fonts.googleapis.com/css2?family=Caveat&family=Indie+Flower&family=Nunito&display=swap');
+  
+  /* Styles de base pour le contenu */
+  ion-content {
+    --background: #F5EED7;
+    font-family: 'Nunito', sans-serif;
+    padding: 12px;
+  }
+  
+  /* En-tête */
+  ion-header {
+    --background: #1F3A5F;   
+  }
+  
+  ion-toolbar {
+    --background: #1F3A5F;   
+    --color: #FFFEF7;
+    --padding-top: 8px;
+    --padding-bottom: 8px;
+  }
+  
+  ion-title {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #F0B400; 
+    text-align: center;
+  }
+  
+  /* Cartes d'information */
+  ion-card {
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+    background: #FFFEF7;
+    position: relative;
+  }
+  
+  /* Effet décoratif spécial pour la page À propos */
+  ion-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 5px;
+    width: 100%;
+    background: linear-gradient(90deg, #F0B400 #D85A00, #1F3A5F);
+  }
+  
+  ion-card-header {
+    background: #1F3A5F;   
+    padding: 18px;
+   
+  }
+  
+  ion-card-title {
+    font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+    color: #F0B400; 
+    margin-bottom: 5px; 
+  }
+  
+  
+  ion-card-subtitle {
+    color: #FFFEF7;
+    opacity: 0.9;
+    font-size: 0.95rem;
+    font-style: italic;
+  }
+  
+  ion-card-content {
+    padding: 20px;
+    color: #2A2B2E;  
+    line-height: 1.7;
+  }
+  
+  /* Style pour les citations */
+  .quote {
+    font-family: 'Caveat', cursive;
+    font-size: 1.4rem;
+    color: #D85A00;
+    line-height: 1.6;
+    padding: 15px 20px;
+    border-left: 3px solid #F0B400; 
+    margin: 25px 0;
+    background: rgba(240, 180, 0, 0.05);
+    border-radius: 0 10px 10px 0;
+    position: relative;
+  }
+  
+
+  
+  /* Sections spéciales À propos */
+  .about-section {
+    margin: 25px 0;
+    padding: 0 10px;
+  }
+  
+  .about-section h2 {
+    font-family: 'Indie Flower', cursive;
+    color: #1F3A5F;   
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 25px;
+  }
+  
+  .about-section h2::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #F0B400; 
+  }
+  
+  /* Séparateur décoratif */
+  .separator {
+    height: 30px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10'%3E%3Cpath d='M0,5 Q25,0 50,5 T100,5' fill='none' stroke='%23F0B400' stroke-width='1'/%3E%3Ccircle cx='50' cy='5' r='3' fill='%23F0B400'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    margin: 20px 0;
+    opacity: 0.6;
+  }
+
+  /* Footer */
+  ion-footer {
+    --background: #1F3A5F;   
+    padding: 8px 0;
+    text-align: center;
+    color: #FFFEF7;
+    font-family: 'Indie Flower', cursive;
+    font-size: 0.9rem;
+  }
+  
+  /* Dates spéciales */
+  .date-info {
+    font-style: italic;
+    color: #1F3A5F;   
+    margin: 10px 0;
+    font-size: 0.9rem;
+  }
+  
+  /* Responsive */
+  @media (max-width: 576px) {
+    ion-card {
+      margin: 15px 0;
+    }
+    
+   
+    
+    ion-title {
+      font-size: 1.4rem;
+    }
+  }

@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Indie+Flower&family=Nunito&display=swap');
+
+ion-content{
+  --background: #F5EED7;
+  padding: 10px;
+  font-family: 'Nunito', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Header du login */
+ion-header {
+  --background: #1F3A5F;
+}
+
+ion-toolbar {
+  --ion-toolbar-background: #1F3A5F;
+  color: #FFFEF7;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+}
+ion-card-header {
+    background:  #1F3A5F;
+    padding: 16px;
+    border-bottom: none;
+    
+  }
+  
+ion-card-title {
+    font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+    color: #F0B400; 
+    margin-bottom: 5px; 
+  }
+
+/* Container principal du login */
+.login-container {
+  background: #FFFEF7;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 400px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.login-title {
+  font-family: 'Caveat', cursive;
+  font-size: 2rem;
+  color: #1F3A5F;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+ion-item {
+  --background: transparent;
+  --border-color: rgba(31, 58, 95, 0.2);
+  --border-radius: 8px;
+  --padding-start: 10px;
+  margin-bottom: 15px;
+}
+
+ ion-label {
+  font-family: 'Nunito', sans-serif;
+  color: #1F3A5F;
+  font-weight: 500;
+}
+
+ion-input {
+  --padding-start: 10px;
+  --placeholder-color: rgba(42, 43, 46, 0.6);
+  --placeholder-opacity: 0.8;
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Option "Se souvenir de moi" */
+.remember-me {
+  margin: 10px 0 20px;
+  display: flex;
+  align-items: center;
+}
+
+ion-checkbox {
+  --background-checked: #F0B400;
+  --border-color-checked: #F0B400;
+  --border-color: rgba(31, 58, 95, 0.3);
+  --size: 18px;
+  margin-right: 10px;
+}
+
+ ion-label {
+  font-size: 0.9rem;
+  color: #2A2B2E;
+}
+
+/* Bouton de connexion */
+ion-button {
+  --background: #1F3A5F;
+  --background-activated: #15293F;
+  --color: #FFFEF7;
+  --border-radius: 8px;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  width: 100%;
+}
+
+
+
+
+
+
+/* Responsive */
+@media (max-width: 576px) {
+  .login-container {
+    padding: 20px;
+    margin: 20px auto;
+  }
+  
+  .login-title {
+    font-size: 1.8rem;
+  }
+  
+  ion-title {
+    font-size: 1.4rem;
+  }
+}

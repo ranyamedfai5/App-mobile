@@ -1,0 +1,178 @@
+
+  
+  @import url('https://fonts.googleapis.com/css2?family=Caveat&family=Indie+Flower&family=Nunito&display=swap');
+  
+  ion-content {
+    --background:  #F5EED7; 
+    font-family: 'Nunito', sans-serif;
+    padding: 12px;
+  }
+  
+  /* En-tête */
+  ion-header {
+    --background: #1F3A5F;
+  }
+  
+  ion-toolbar {
+    --background: #1F3A5F;
+    --color: #FFFEF7; 
+    --padding-top: 8px;
+    --padding-bottom: 8px;
+  }
+  
+  ion-title {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #F0B400;
+    text-align: center;
+  }
+  
+  /* Rafraîchissement */
+  ion-refresher {
+    --background: #1F3A5F;
+  }
+  
+  ion-refresher-content {
+    color: #FFFEF7; 
+  }
+  
+  ion-label {
+    font-weight: 500;
+    color: #2A2B2E;   
+  }
+  
+
+  ion-list {
+    background: transparent;
+    padding: 5px 0;
+  }
+  
+  ion-item {
+    --background: #FFFEF7; 
+    --border-radius: 12px;
+    margin-bottom: 16px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    position: relative;
+  }
+  
+
+  ion-item::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent 80%, rgba(31, 58, 95, 0.05) 100%);
+    pointer-events: none;
+  }
+  
+
+  ion-card {
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 16px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background: #FFFEF7; 
+    transition: all 0.3s ease;
+  }
+  
+  ion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); 
+  }
+  
+  ion-card-header {
+    background: #1F3A5F;
+    padding: 16px;
+    border-bottom: none;
+  }
+  
+  ion-card-title {
+    font-family: 'Caveat', cursive;
+    font-size: 1.5rem;
+    color: #F0B400;
+    margin-bottom: 5px;
+  }
+  
+  ion-card-content {
+    padding: 18px;
+    color: #2A2B2E;   
+  }
+  
+  ion-img, .gallery-item ion-img, .gallery-image {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    margin-bottom: 15px;
+  }
+  
+  .gallery-item ion-img:hover, .gallery-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); 
+  }
+  
+  .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 10px 5px;
+  }
+  
+  .gallery-item {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #FFFEF7; 
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .gallery-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  .gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    background: rgba(31, 58, 95, 0.7);
+    color: #FFFEF7; 
+    font-size: 0.85rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    text-align: center;
+  }
+  
+  .gallery-item:hover .gallery-caption {
+    transform: translateY(0);
+  }
+  
+ 
+  
+  /* Footer */
+  ion-footer {
+    --background: #1F3A5F;
+    padding: 8px 0;
+    text-align: center;
+    color: #FFFEF7; 
+    font-family: 'Indie Flower', cursive;
+    font-size: 0.9rem;
+  }
+  
+  /* Responsive */
+  @media (max-width: 576px) {
+    .gallery-container {
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+    
+    ion-title {
+      font-size: 1.4rem;
+    }
+  }

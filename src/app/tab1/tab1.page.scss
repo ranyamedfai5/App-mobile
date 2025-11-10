@@ -1,0 +1,174 @@
+/* Contexte général de la page */
+@import url('https://fonts.googleapis.com/css2?family=Caveat&family=Indie+Flower&family=Nunito&display=swap');
+ion-content {
+    --background: #F5EED7;; /* Beige clair, inspiré du sable du désert */
+    padding: 10px;
+    font-family: 'Nunito', sans-serif;
+    letter-spacing: 0.02em;
+  }
+  
+  /* Style du header */
+  ion-header {
+    --background: #1F3A5F;  /* Jaune or, couleur du Petit Prince */
+    
+  }
+  
+  ion-toolbar {
+    --ion-toolbar-background:  #1F3A5F;
+    color: #FFFEF7;  
+    --padding-top: 8px;
+  --padding-bottom: 8px;
+    
+  }
+  
+  ion-title {
+    font-family: 'Indie Flower', cursive;
+    font-size: 1.6rem;
+  font-weight: 600;
+        color: #F0B400;
+        text-align: center;
+  }
+  
+  /* Style du refresher */
+  ion-refresher {
+    --background:#1F3A5F; 
+  }
+  
+  ion-refresher-content {
+    color: #fff;
+  }
+
+  .favorites-container {
+    background: rgba(31, 58, 95, 0.05);
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* Toggle pour afficher les favoris */
+  ion-toggle {
+    --handle-background:  #F0B400; 
+  --handle-background-checked:  #FF6B6B; 
+  --background:  #1F3A5F;  
+  --background-checked:  #1F3A5F;  
+  --handle-width: 24px;
+  --handle-height: 24px;
+  --handle-border-radius: 50%;
+  --handle-box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  ion-toggle:checked {
+    --handle-background:  #FF6B6B; 
+  }
+  
+  ion-label {
+    font-weight: 500;
+  color:  #2A2B2E;   
+  font-size: 1rem;
+  }
+  ion-list {
+    background: transparent;
+  padding: 5px 0;
+  }
+  
+  ion-item {
+    --background: #fff;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  }
+  
+ 
+  ion-card {
+    border-radius: 15px;
+    margin: 16px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+  transition: transform 0.3s ease;
+  background:#FFFEF7; 
+  }
+  ion-card:active {
+    transform: scale(0.98);
+  }
+
+  ion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  ion-card-header {
+    background:  #1F3A5F;
+    padding: 16px;
+    border-bottom: none;
+    
+  }
+  
+  ion-card-title {
+    font-family: 'Caveat', cursive;
+  font-size: 1.5rem;
+    color: #F0B400; 
+    margin-bottom: 5px; 
+  }
+  
+  ion-card-subtitle {
+    color: #FFFEF7; 
+    opacity: 0.9;
+    font-size: 0.9rem;
+    font-style: italic;
+  }
+  
+  ion-card-content {
+    padding: 18px;
+    line-height: 1.6;
+    color:#2A2B2E;
+  }
+  
+  ion-img, .full-width-img {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+  }
+  
+  ion-img:active, .full-width-img:active {
+    transform: scale(0.98);
+  }
+
+  .article-divider {
+    height: 20px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10'%3E%3Cpath d='M0,5 Q25,0 50,5 T100,5' fill='none' stroke='%23F0B400' stroke-width='1'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    margin: 20px 0;
+    opacity: 0.6;
+  }
+
+
+
+  body {
+    background-color: #F8F4E6;
+  }
+  
+  ion-footer {
+    --background:  #1F3A5F; 
+  padding: 8px 0;
+  text-align: center;
+  color:  #FFFEF7;  
+  font-family: 'Indie Flower', cursive;
+  font-size: 0.9rem;
+  }
+
+ 
+  /* Responsive */
+  @media (max-width: 576px) {
+    ion-card {
+      margin: 12px 0;
+    }
+    
+    ion-title {
+      font-size: 1.4rem;
+    }
+  }
+  

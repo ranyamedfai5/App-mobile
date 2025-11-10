@@ -1,1 +1,93 @@
 
+ion-header {
+    background: linear-gradient(90deg, rgba(255, 102, 0, 1) 0%, rgba(255, 152, 0, 1) 100%);
+    color: white;
+  }
+  
+  ion-title {
+    font-size: 22px;
+    font-weight: bold;
+  }
+  
+  ion-content {
+    background-color: #f0f8ff;
+    padding: 10px;
+  }
+  
+
+  
+  ion-item {
+    padding: 12px;
+    background-color: #ffffff;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  ion-icon {
+    font-size: 22px;
+    color: #dfa63c;
+  }
+  
+  ion-label {
+    font-size: 16px;
+    color: #333;
+  }
+  
+  ion-tab-button {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.8rem;
+   
+    
+    position: relative;
+    overflow: visible;
+  }
+  
+ 
+  ion-tab-button.tab-selected {
+    font-weight: 600;
+  }
+  
+  ion-tab-button.tab-selected::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 25%;
+    width: 50%;
+    height: 3px;
+    background-color: #F0B400;
+    border-radius: 3px 3px 0 0;
+  }
+  
+  /* Icônes des onglets */
+  ion-tab-button ion-icon {
+    font-size: 1.3rem;
+    margin-bottom: 2px;
+  }
+  
+  /* Animation lors du changement d'onglet */
+  ion-tab-button {
+    transition: all 0.3s ease;
+  }
+  
+  ion-tab-button:active {
+    transform: scale(0.95);
+  }
+  
+  /* Style spécifique pour chaque onglet */
+  ion-tab-button[tab="articles"] ion-icon {
+    color: rgba(240, 180, 0, 0.9);
+  }
+  
+  ion-tab-button[tab="galeries"] ion-icon {
+    color: rgba(240, 180, 0, 0.9);
+  }
+  
+  ion-tab-button[tab="dates"] ion-icon {
+    color: rgba(240, 180, 0, 0.9);
+  }
+  
+  ion-tab-button[tab="contact"] ion-icon {
+    color: rgba(240, 180, 0, 0.9);
+  }
+ 
